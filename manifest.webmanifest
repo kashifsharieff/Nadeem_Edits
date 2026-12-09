@@ -1,1 +1,10 @@
-{"name":"Nadeem_Edits Pro Studio","short_name":"Nadeem_Edits","start_url":"./","scope":"./","display":"standalone","background_color":"#080808","theme_color":"#090909","description":"Premium multi-track video editing studio","icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{
+  "name": "Nadeem_Edits Creative Studio 3.0",
+  "short_name": "Nadeem_Edits",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#090909",
+  "description": "Nadeem_Edits full edition video creative studio"
+}
